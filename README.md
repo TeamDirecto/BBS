@@ -1,6 +1,6 @@
 # BBS — Baby Shower 2027
 
-Invitación web responsive para el domingo 31 de enero de 2027. Tema neutro: bebé arcoíris, osito, nubes y estrellas, con base beige y colores pastel.
+Invitación web responsive para el domingo 31 de enero de 2027. Tema neutro: arcoíris, osito, nubes y estrellas, con base beige y colores pastel.
 
 ## Vista local
 
